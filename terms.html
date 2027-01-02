@@ -35,63 +35,11 @@
       line-height: 1.8;
     }
 
-    /* Navigation */
-    nav {
-      position: fixed;
-      top: 0;
-      width: 100%;
-      background: rgba(12, 12, 13, 0.95);
-      backdrop-filter: blur(10px);
-      z-index: 1000;
-      border-bottom: 1px solid var(--border);
-    }
-
-    nav .nav-container {
-      max-width: 1200px;
-      margin: 0 auto;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 1rem 2rem;
-    }
-
-    nav .logo {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 1.5rem;
-      font-weight: 700;
-      color: var(--text);
-      text-decoration: none;
-    }
-
-    nav .logo img {
-      height: 32px;
-      width: auto;
-    }
-
-    nav .nav-links {
-      display: flex;
-      gap: 2rem;
-      align-items: center;
-    }
-
-    nav .nav-links a {
-      color: var(--text-dim);
-      font-weight: 500;
-      transition: color 0.3s ease;
-      text-decoration: none;
-    }
-
-    nav .nav-links a:hover {
-      color: var(--text);
-    }
-
     /* Main Content */
     .main-content {
       max-width: 900px;
       margin: 0 auto;
-      padding: 8rem 2rem 4rem;
+      padding: 3rem 2rem 4rem;
     }
 
     .content-box {
@@ -172,21 +120,6 @@
       color: var(--text);
     }
 
-    /* Footer */
-    footer {
-      background: rgba(19, 19, 22, 0.95);
-      padding: 2rem;
-      border-top: 1px solid var(--border);
-      text-align: center;
-      color: var(--text-dim);
-      margin-top: 4rem;
-    }
-
-    footer a {
-      color: var(--primary);
-      margin: 0 0.5rem;
-    }
-
     @media (max-width: 768px) {
       .content-box {
         padding: 2rem 1.5rem;
@@ -201,23 +134,31 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="/stock/site.css" />
 </head>
 <body>
 
   <!-- Navigation -->
-  <nav>
-    <div class="nav-container">
-      <a href="index.html" class="logo">
-        <img src="images/logo.png" alt="Stock Score Logo" />
-        Stock Score
-      </a>
-      <div class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="privacy-policy.html">Privacy</a>
-        <a href="contact.html">Contact</a>
+  <nav class="site-nav" aria-label="Main">
+    <div class="nav-inner">
+      <a class="brand" href="/"><img src="/images/logo.png" alt="" width="32" height="32" />Stock Score</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="/#features">Features</a>
+        <a href="/#screenshots">App Preview</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/stock/">Stock Scores</a>
+        <a href="/news.html">Market News</a>
+        <a href="/privacy-policy.html">Privacy</a>
+        <a href="/contact.html">Contact</a>
       </div>
     </div>
   </nav>
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', function () {
+      this.setAttribute('aria-expanded', document.getElementById('navLinks').classList.toggle('active'));
+    });
+  </script>
 
   <!-- Main Content -->
   <div class="main-content">
@@ -344,13 +285,43 @@
   </div>
 
   <!-- Footer -->
-  <footer>
-    <p>© 2026 Stock Score. All rights reserved.</p>
-    <p>
-      <a href="index.html">Home</a> |
-      <a href="privacy-policy.html">Privacy Policy</a> |
-      <a href="contact.html">Contact Us</a>
-    </p>
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div>
+        <h2>Stock Score</h2>
+        <p>Your intelligent companion for stock market investing. Make data-driven decisions with confidence.</p>
+      </div>
+      <div>
+        <h2>Quick Links</h2>
+        <ul>
+          <li><a href="/#features">Features</a></li>
+          <li><a href="/#screenshots">Screenshots</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li><a href="/stock/">Stock Scores</a></li>
+          <li><a href="/news.html">Market News</a></li>
+          <li><a href="/contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="/terms.html">Terms &amp; Conditions</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Connect</h2>
+        <ul>
+          <li><a href="/contact.html">Get in Touch</a></li>
+          <li><a href="mailto:info@stockscore.co.uk">info@stockscore.co.uk</a></li>
+          <li><a href="https://x.com/StockScoreUK" target="_blank" rel="noopener noreferrer">X (Twitter)</a></li>
+          <li><a href="https://threads.net/@StockScoreUK" target="_blank" rel="noopener noreferrer">Threads</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2027 Stock Score. All rights reserved. Investment involves risk. Past performance does not guarantee future results.</p>
+    </div>
   </footer>
 
 </body>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stock Scores: 50 Popular Stocks Scored out of 10</title>
+  <meta name="description" content="See the Stock Score for 50 popular stocks, from Apple to Walmart. Each is scored out of 10 overall and across nine categories. Updated 2 January 2027." />
+  <link rel="canonical" href="https://www.stockscore.co.uk/stock/" />
+  <link rel="icon" href="/images/logo.png" />
+  <link rel="apple-touch-icon" href="/images/180.png" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="apple-itunes-app" content="app-id=6504912938" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Stock Score" />
+  <meta property="og:url" content="https://www.stockscore.co.uk/stock/" />
+  <meta property="og:title" content="Stock Scores: 50 Popular Stocks Scored out of 10" />
+  <meta property="og:description" content="See the Stock Score for 50 popular stocks, from Apple to Walmart. Each is scored out of 10 overall and across nine categories. Updated 2 January 2027." />
+  <meta property="og:image" content="https://www.stockscore.co.uk/images/og-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@StockScoreUK" />
+
+  <link rel="stylesheet" href="/stock/site.css" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Roboto, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      background: #0f172a linear-gradient(135deg, #0f172a, #1e293b) fixed;
+      color: #fff; line-height: 1.6; min-height: 100vh;
+    }
+    a { color: #2dd4bf; }
+    a:focus-visible { outline: 3px solid #2dd4bf; outline-offset: 3px; border-radius: 6px; }
+    main { width: 100%; max-width: 960px; margin: 0 auto; padding: 0 16px; }
+    h1 { font-size: 1.75rem; line-height: 1.2; margin: 16px 0 8px; }
+    .intro { color: #cbd5e1; margin-bottom: 24px; }
+    .list { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+    .list a { display: flex; align-items: center; gap: 12px; padding: 12px; border-radius: 10px; color: #fff; text-decoration: none;
+      background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.1); }
+    .list a:hover { background: rgba(255,255,255,.1); }
+    .logo { width: 40px; height: 40px; border-radius: 6px; object-fit: contain; flex: none; }
+    .logo-text { display: grid; place-items: center; background: #424242; color: #2dd4bf; font-weight: 700; }
+    .name { flex: 1; min-width: 0; font-weight: 600; line-height: 1.3; }
+    .name small { display: block; color: #adb5bd; font-size: .875rem; font-weight: 400; }
+  </style>
+</head>
+<body>
+  <nav class="site-nav" aria-label="Main">
+    <div class="nav-inner">
+      <a class="brand" href="/"><img src="/images/logo.png" alt="" width="32" height="32" />Stock Score</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="/#features">Features</a>
+        <a href="/#screenshots">App Preview</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/stock/" aria-current="true">Stock Scores</a>
+        <a href="/news.html">Market News</a>
+        <a href="/privacy-policy.html">Privacy</a>
+        <a href="/contact.html">Contact</a>
+      </div>
+    </div>
+  </nav>
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', function () {
+      this.setAttribute('aria-expanded', document.getElementById('navLinks').classList.toggle('active'));
+    });
+  </script>
+
+  <main>
+    <h1>Stock Scores</h1>
+    <p class="intro">50 popular stocks, each scored out of 10. Choose a stock to see its overall score and nine category scores. Last updated <time datetime="2027-01-02">2 January 2027</time>.</p>
+    <ul class="list">
+      <li><a href="/stock/adbe/"><img class="logo" src="/logos/ADBE.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Adobe<small>ADBE</small></span></a></li>
+      <li><a href="/stock/amd/"><img class="logo" src="/logos/AMD.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Advanced Micro Devices<small>AMD</small></span></a></li>
+      <li><a href="/stock/abnb/"><img class="logo" src="/logos/ABNB.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Airbnb<small>ABNB</small></span></a></li>
+      <li><a href="/stock/googl/"><img class="logo" src="/logos/GOOGL.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Alphabet<small>GOOGL</small></span></a></li>
+      <li><a href="/stock/amzn/"><img class="logo" src="/logos/AMZN.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Amazon<small>AMZN</small></span></a></li>
+      <li><a href="/stock/aapl/"><img class="logo" src="/logos/AAPL.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Apple<small>AAPL</small></span></a></li>
+      <li><a href="/stock/arm/"><img class="logo" src="/logos/ARM.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Arm Holdings<small>ARM</small></span></a></li>
+      <li><a href="/stock/asml/"><img class="logo" src="/logos/ASML.png" alt="" width="64" height="64" loading="lazy" /><span class="name">ASML<small>ASML</small></span></a></li>
+      <li><a href="/stock/brk-b/"><img class="logo" src="/logos/BRK-B.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Berkshire Hathaway<small>BRK-B</small></span></a></li>
+      <li><a href="/stock/ba/"><img class="logo" src="/logos/BA.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Boeing<small>BA</small></span></a></li>
+      <li><a href="/stock/avgo/"><img class="logo" src="/logos/AVGO.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Broadcom<small>AVGO</small></span></a></li>
+      <li><a href="/stock/ko/"><img class="logo" src="/logos/KO.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Coca-Cola<small>KO</small></span></a></li>
+      <li><a href="/stock/coin/"><img class="logo" src="/logos/COIN.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Coinbase Global<small>COIN</small></span></a></li>
+      <li><a href="/stock/cost/"><img class="logo" src="/logos/COST.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Costco Wholesale<small>COST</small></span></a></li>
+      <li><a href="/stock/lly/"><img class="logo" src="/logos/LLY.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Eli Lilly<small>LLY</small></span></a></li>
+      <li><a href="/stock/xom/"><img class="logo" src="/logos/XOM.png" alt="" width="64" height="64" loading="lazy" /><span class="name">ExxonMobil<small>XOM</small></span></a></li>
+      <li><a href="/stock/f/"><img class="logo" src="/logos/F.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Ford Motor<small>F</small></span></a></li>
+      <li><a href="/stock/gme/"><img class="logo" src="/logos/GME.png" alt="" width="64" height="64" loading="lazy" /><span class="name">GameStop<small>GME</small></span></a></li>
+      <li><a href="/stock/hims/"><img class="logo" src="/logos/HIMS.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Hims &amp; Hers Health<small>HIMS</small></span></a></li>
+      <li><a href="/stock/intc/"><img class="logo" src="/logos/INTC.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Intel<small>INTC</small></span></a></li>
+      <li><a href="/stock/jnj/"><img class="logo" src="/logos/JNJ.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Johnson &amp; Johnson<small>JNJ</small></span></a></li>
+      <li><a href="/stock/ma/"><img class="logo" src="/logos/MA.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Mastercard<small>MA</small></span></a></li>
+      <li><a href="/stock/mcd/"><img class="logo" src="/logos/MCD.png" alt="" width="64" height="64" loading="lazy" /><span class="name">McDonald&#x27;s<small>MCD</small></span></a></li>
+      <li><a href="/stock/meta/"><img class="logo" src="/logos/META.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Meta Platforms<small>META</small></span></a></li>
+      <li><a href="/stock/mu/"><img class="logo" src="/logos/MU.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Micron Technology<small>MU</small></span></a></li>
+      <li><a href="/stock/msft/"><img class="logo" src="/logos/MSFT.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Microsoft<small>MSFT</small></span></a></li>
+      <li><a href="/stock/nflx/"><img class="logo" src="/logos/NFLX.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Netflix<small>NFLX</small></span></a></li>
+      <li><a href="/stock/nke/"><img class="logo" src="/logos/NKE.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Nike<small>NKE</small></span></a></li>
+      <li><a href="/stock/nvo/"><img class="logo" src="/logos/NVO.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Novo Nordisk<small>NVO</small></span></a></li>
+      <li><a href="/stock/nvda/"><img class="logo" src="/logos/NVDA.png" alt="" width="64" height="64" loading="lazy" /><span class="name">NVIDIA<small>NVDA</small></span></a></li>
+      <li><a href="/stock/orcl/"><img class="logo" src="/logos/ORCL.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Oracle<small>ORCL</small></span></a></li>
+      <li><a href="/stock/pltr/"><img class="logo" src="/logos/PLTR.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Palantir Technologies<small>PLTR</small></span></a></li>
+      <li><a href="/stock/pypl/"><img class="logo" src="/logos/PYPL.png" alt="" width="64" height="64" loading="lazy" /><span class="name">PayPal Holdings<small>PYPL</small></span></a></li>
+      <li><a href="/stock/pfe/"><img class="logo" src="/logos/PFE.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Pfizer<small>PFE</small></span></a></li>
+      <li><a href="/stock/qcom/"><img class="logo" src="/logos/QCOM.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Qualcomm<small>QCOM</small></span></a></li>
+      <li><a href="/stock/hood/"><img class="logo" src="/logos/HOOD.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Robinhood Markets<small>HOOD</small></span></a></li>
+      <li><a href="/stock/rklb/"><img class="logo" src="/logos/RKLB.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Rocket Lab<small>RKLB</small></span></a></li>
+      <li><a href="/stock/crm/"><img class="logo" src="/logos/CRM.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Salesforce<small>CRM</small></span></a></li>
+      <li><a href="/stock/shop/"><img class="logo" src="/logos/SHOP.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Shopify<small>SHOP</small></span></a></li>
+      <li><a href="/stock/sofi/"><img class="logo" src="/logos/SOFI.png" alt="" width="64" height="64" loading="lazy" /><span class="name">SoFi Technologies<small>SOFI</small></span></a></li>
+      <li><a href="/stock/sbux/"><img class="logo" src="/logos/SBUX.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Starbucks<small>SBUX</small></span></a></li>
+      <li><a href="/stock/mstr/"><img class="logo" src="/logos/MSTR.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Strategy<small>MSTR</small></span></a></li>
+      <li><a href="/stock/smci/"><img class="logo" src="/logos/SMCI.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Super Micro Computer<small>SMCI</small></span></a></li>
+      <li><a href="/stock/tsla/"><img class="logo" src="/logos/TSLA.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Tesla<small>TSLA</small></span></a></li>
+      <li><a href="/stock/tsm/"><img class="logo" src="/logos/TSM.png" alt="" width="64" height="64" loading="lazy" /><span class="name">TSMC<small>TSM</small></span></a></li>
+      <li><a href="/stock/uber/"><img class="logo" src="/logos/UBER.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Uber Technologies<small>UBER</small></span></a></li>
+      <li><a href="/stock/unh/"><img class="logo" src="/logos/UNH.png" alt="" width="64" height="64" loading="lazy" /><span class="name">UnitedHealth Group<small>UNH</small></span></a></li>
+      <li><a href="/stock/v/"><img class="logo" src="/logos/V.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Visa<small>V</small></span></a></li>
+      <li><a href="/stock/wmt/"><img class="logo" src="/logos/WMT.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Walmart<small>WMT</small></span></a></li>
+      <li><a href="/stock/dis/"><img class="logo" src="/logos/DIS.png" alt="" width="64" height="64" loading="lazy" /><span class="name">Walt Disney<small>DIS</small></span></a></li>
+    </ul>
+    <p class="disclaimer">This is data, not financial advice. Scores are calculated automatically from market data, can change, and may contain errors. Investments can fall as well as rise.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div>
+        <h2>Stock Score</h2>
+        <p>Your intelligent companion for stock market investing. Make data-driven decisions with confidence.</p>
+      </div>
+      <div>
+        <h2>Quick Links</h2>
+        <ul>
+          <li><a href="/#features">Features</a></li>
+          <li><a href="/#screenshots">Screenshots</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li><a href="/stock/">Stock Scores</a></li>
+          <li><a href="/news.html">Market News</a></li>
+          <li><a href="/contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="/terms.html">Terms &amp; Conditions</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Connect</h2>
+        <ul>
+          <li><a href="/contact.html">Get in Touch</a></li>
+          <li><a href="mailto:info@stockscore.co.uk">info@stockscore.co.uk</a></li>
+          <li><a href="https://x.com/StockScoreUK" target="_blank" rel="noopener noreferrer">X (Twitter)</a></li>
+          <li><a href="https://threads.net/@StockScoreUK" target="_blank" rel="noopener noreferrer">Threads</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2027 Stock Score. All rights reserved. Investment involves risk. Past performance does not guarantee future results.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -243,6 +243,12 @@
       color: var(--text);
     }
 
+    /* Keep the links on one line on tablets */
+    @media (min-width: 769px) and (max-width: 1000px) {
+      nav .logo { font-size: 1.25rem; white-space: nowrap; }
+      nav .nav-links { gap: 0.8rem; font-size: 0.85rem; white-space: nowrap; }
+    }
+
     /* Hero Section */
     .hero {
       padding: 8rem 2rem 4rem;
@@ -700,6 +706,7 @@
         <a href="#features">Features</a>
         <a href="#screenshots">App Preview</a>
         <a href="#faq">FAQ</a>
+        <a href="/stock/">Stock Scores</a>
         <a href="news.html">Market News</a>
         <a href="privacy-policy.html">Privacy</a>
         <a href="contact.html">Contact</a>
@@ -941,6 +948,7 @@
           <li><a href="#features">Features</a></li>
           <li><a href="#screenshots">Screenshots</a></li>
           <li><a href="#faq">FAQ</a></li>
+          <li><a href="/stock/">Stock Scores</a></li>
           <li><a href="news.html">Market News</a></li>
           <li><a href="contact.html">Contact Us</a></li>
         </ul>
@@ -965,7 +973,7 @@
     </div>
     
     <div class="footer-bottom">
-      <p>© 2025 Stock Score. All rights reserved. Investment involves risk. Past performance does not guarantee future results.</p>
+      <p>© 2027 Stock Score. All rights reserved. Investment involves risk. Past performance does not guarantee future results.</p>
     </div>
   </footer>
 

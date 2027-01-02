@@ -1,0 +1,802 @@
+{
+ "AAPL": {
+  "company": "Apple Inc.",
+  "date": "2027-01-02",
+  "overall": 5,
+  "scores": {
+   "market_performance": 6,
+   "valuation_ratios": 5,
+   "profitability": 7,
+   "growth_metrics": 4,
+   "recommendations": 7,
+   "liquidity_and_solvency": 2,
+   "price_targets": 5,
+   "ownership_and_sentiment": 6,
+   "forecast_and_trends": 5
+  }
+ },
+ "ABNB": {
+  "company": "Airbnb, Inc.",
+  "date": "2027-01-02",
+  "overall": 7,
+  "scores": {
+   "market_performance": 6,
+   "valuation_ratios": 3,
+   "profitability": 8,
+   "growth_metrics": 9,
+   "recommendations": 7,
+   "liquidity_and_solvency": 10,
+   "price_targets": 7,
+   "ownership_and_sentiment": 5,
+   "forecast_and_trends": 6
+  }
+ },
+ "ADBE": {
+  "company": "Adobe Inc.",
+  "date": "2027-01-02",
+  "overall": 5,
+  "scores": {
+   "market_performance": 4,
+   "valuation_ratios": 9,
+   "profitability": 7,
+   "growth_metrics": 4,
+   "recommendations": 5,
+   "liquidity_and_solvency": 2,
+   "price_targets": 5,
+   "ownership_and_sentiment": 5,
+   "forecast_and_trends": 4
+  }
+ },
+ "AMD": {
+  "company": "Advanced Micro Devices, Inc.",
+  "date": "2027-01-02",
+  "overall": 7,
+  "scores": {
+   "market_performance": 6,
+   "valuation_ratios": 7,
+   "profitability": 5,
+   "growth_metrics": 9,
+   "recommendations": 8,
+   "liquidity_and_solvency": 10,
+   "price_targets": 8,
+   "ownership_and_sentiment": 7,
+   "forecast_and_trends": 9
+  }
+ },
+ "AMZN": {
+  "company": "Amazon.com, Inc.",
+  "date": "2027-01-02",
+  "overall": 6,
+  "scores": {
+   "market_performance": 6,
+   "valuation_ratios": 5,
+   "profitability": 7,
+   "growth_metrics": 5,
+   "recommendations": 8,
+   "liquidity_and_solvency": 6,
+   "price_targets": 7,
+   "ownership_and_sentiment": 6,
+   "forecast_and_trends": 6
+  }
+ },
+ "ARM": {
+  "company": "Arm Holdings plc",
+  "date": "2027-01-02",
+  "overall": 6,
+  "scores": {
+   "market_performance": 4,
+   "valuation_ratios": 4,
+   "profitability": 6,
+   "growth_metrics": 4,
+   "recommendations": 7,
+   "liquidity_and_solvency": 10,
+   "price_targets": 8,
+   "ownership_and_sentiment": 6,
+   "forecast_and_trends": 7
+  }
+ },
+ "ASML": {
+  "company": "ASML Holding N.V.",
+  "date": "2027-01-02",
+  "overall": 7,
+  "scores": {
+   "market_performance": 5,
+   "valuation_ratios": 6,
+   "profitability": 7,
+   "growth_metrics": 10,
+   "recommendations": 8,
+   "liquidity_and_solvency": 6,
+   "price_targets": 8,
+   "ownership_and_sentiment": 4,
+   "forecast_and_trends": 8
+  }
+ },
+ "AVGO": {
+  "company": "Broadcom Inc.",
+  "date": "2027-01-02",
+  "overall": 8,
+  "scores": {
+   "market_performance": 6,
+   "valuation_ratios": 7,
+   "profitability": 8,
+   "growth_metrics": 10,
+   "recommendations": 8,
+   "liquidity_and_solvency": 9,
+   "price_targets": 7,
+   "ownership_and_sentiment": 5,
+   "forecast_and_trends": 6
+  }
+ },
+ "BA": {
+  "company": "The Boeing Company",
+  "date": "2027-01-02",
+  "overall": 5,
+  "scores": {
+   "market_performance": 4,
+   "valuation_ratios": 2,
+   "profitability": 4,
+   "growth_metrics": 5,
+   "recommendations": 8,
+   "liquidity_and_solvency": 3,
+   "price_targets": 9,
+   "ownership_and_sentiment": 6,
+   "forecast_and_trends": 2
+  }
+ },
+ "BRK-B": {
+  "company": "Berkshire Hathaway Inc.",
+  "date": "2027-01-02",
+  "overall": 5,
+  "scores": {
+   "market_performance": 7,
+   "valuation_ratios": 4,
+   "profitability": 6,
+   "growth_metrics": 4,
+   "recommendations": 5,
+   "liquidity_and_solvency": 10,
+   "price_targets": 4,
+   "ownership_and_sentiment": 4,
+   "forecast_and_trends": 6
+  }
+ },
+ "COIN": {
+  "company": "Coinbase Global, Inc.",
+  "date": "2027-01-02",
+  "overall": 5,
+  "scores": {
+   "market_performance": 3,
+   "valuation_ratios": 4,
+   "profitability": 5,
+   "growth_metrics": 6,
+   "recommendations": 7,
+   "liquidity_and_solvency": 10,
+   "price_targets": 8,
+   "ownership_and_sentiment": 4,
+   "forecast_and_trends": 6
+  }
+ },
+ "COST": {
+  "company": "Costco Wholesale Corporation",
+  "date": "2027-01-02",
+  "overall": 6,
+  "scores": {
+   "market_performance": 6,
+   "valuation_ratios": 4,
+   "profitability": 5,
+   "growth_metrics": 9,
+   "recommendations": 7,
+   "liquidity_and_solvency": 4,
+   "price_targets": 5,
+   "ownership_and_sentiment": 6,
+   "forecast_and_trends": 6
+  }
+ },
+ "CRM": {
+  "company": "Salesforce, Inc.",
+  "date": "2027-01-02",
+  "overall": 6,
+  "scores": {
+   "market_performance": 4,
+   "valuation_ratios": 9,
+   "profitability": 6,
+   "growth_metrics": 4,
+   "recommendations": 7,
+   "liquidity_and_solvency": 1,
+   "price_targets": 9,
+   "ownership_and_sentiment": 6,
+   "forecast_and_trends": 7
+  }
+ },
+ "DIS": {
+  "company": "The Walt Disney Company",
+  "date": "2027-01-02",
+  "overall": 7,
+  "scores": {
+   "market_performance": 7,
+   "valuation_ratios": 9,
+   "profitability": 5,
+   "growth_metrics": 8,
+   "recommendations": 8,
+   "liquidity_and_solvency": 4,
+   "price_targets": 5,
+   "ownership_and_sentiment": 7,
+   "forecast_and_trends": 7
+  }
+ },
+ "F": {
+  "company": "Ford Motor Company",
+  "date": "2027-01-02",
+  "overall": 5,
+  "scores": {
+   "market_performance": 4,
+   "valuation_ratios": 8,
+   "profitability": 4,
+   "growth_metrics": 3,
+   "recommendations": 7,
+   "liquidity_and_solvency": 5,
+   "price_targets": 6,
+   "ownership_and_sentiment": 4,
+   "forecast_and_trends": 6
+  }
+ },
+ "GME": {
+  "company": "GameStop Corp.",
+  "date": "2027-01-02",
+  "overall": 6,
+  "scores": {
+   "market_performance": 5,
+   "valuation_ratios": 8,
+   "profitability": 7,
+   "growth_metrics": 2,
+   "recommendations": 9,
+   "liquidity_and_solvency": 10,
+   "price_targets": 8,
+   "ownership_and_sentiment": 5,
+   "forecast_and_trends": 5
+  }
+ },
+ "GOOGL": {
+  "company": "Alphabet Inc.",
+  "date": "2027-01-02",
+  "overall": 6,
+  "scores": {
+   "market_performance": 4,
+   "valuation_ratios": 6,
+   "profitability": 8,
+   "growth_metrics": 5,
+   "recommendations": 8,
+   "liquidity_and_solvency": 10,
+   "price_targets": 9,
+   "ownership_and_sentiment": 5,
+   "forecast_and_trends": 5
+  }
+ },
+ "HIMS": {
+  "company": "Hims & Hers Health, Inc.",
+  "date": "2027-01-02",
+  "overall": 5,
+  "scores": {
+   "market_performance": 3,
+   "valuation_ratios": 4,
+   "profitability": 4,
+   "growth_metrics": 8,
+   "recommendations": 6,
+   "liquidity_and_solvency": 3,
+   "price_targets": 8,
+   "ownership_and_sentiment": 5,
+   "forecast_and_trends": 1
+  }
+ },
+ "HOOD": {
+  "company": "Robinhood Markets, Inc.",
+  "date": "2027-01-02",
+  "overall": 6,
+  "scores": {
+   "market_performance": 3,
+   "valuation_ratios": 3,
+   "profitability": 9,
+   "growth_metrics": 4,
+   "recommendations": 8,
+   "liquidity_and_solvency": 10,
+   "price_targets": 8,
+   "ownership_and_sentiment": 5,
+   "forecast_and_trends": 4
+  }
+ },
+ "INTC": {
+  "company": "Intel Corporation",
+  "date": "2027-01-02",
+  "overall": 5,
+  "scores": {
+   "market_performance": 4,
+   "valuation_ratios": 8,
+   "profitability": 3,
+   "growth_metrics": 3,
+   "recommendations": 6,
+   "liquidity_and_solvency": 9,
+   "price_targets": 8,
+   "ownership_and_sentiment": 7,
+   "forecast_and_trends": 3
+  }
+ },
+ "JNJ": {
+  "company": "Johnson & Johnson",
+  "date": "2027-01-02",
+  "overall": 6,
+  "scores": {
+   "market_performance": 6,
+   "valuation_ratios": 7,
+   "profitability": 7,
+   "growth_metrics": 3,
+   "recommendations": 7,
+   "liquidity_and_solvency": 4,
+   "price_targets": 6,
+   "ownership_and_sentiment": 7,
+   "forecast_and_trends": 3
+  }
+ },
+ "KO": {
+  "company": "The Coca-Cola Company",
+  "date": "2027-01-02",
+  "overall": 6,
+  "scores": {
+   "market_performance": 7,
+   "valuation_ratios": 3,
+   "profitability": 9,
+   "growth_metrics": 6,
+   "recommendations": 8,
+   "liquidity_and_solvency": 7,
+   "price_targets": 5,
+   "ownership_and_sentiment": 7,
+   "forecast_and_trends": 5
+  }
+ },
+ "LLY": {
+  "company": "Eli Lilly and Company",
+  "date": "2027-01-02",
+  "overall": 7,
+  "scores": {
+   "market_performance": 7,
+   "valuation_ratios": 5,
+   "profitability": 9,
+   "growth_metrics": 6,
+   "recommendations": 8,
+   "liquidity_and_solvency": 4,
+   "price_targets": 6,
+   "ownership_and_sentiment": 6,
+   "forecast_and_trends": 7
+  }
+ },
+ "MA": {
+  "company": "Mastercard Incorporated",
+  "date": "2027-01-02",
+  "overall": 7,
+  "scores": {
+   "market_performance": 7,
+   "valuation_ratios": 3,
+   "profitability": 10,
+   "growth_metrics": 8,
+   "recommendations": 8,
+   "liquidity_and_solvency": 8,
+   "price_targets": 6,
+   "ownership_and_sentiment": 7,
+   "forecast_and_trends": 6
+  }
+ },
+ "MCD": {
+  "company": "McDonald's Corporation",
+  "date": "2027-01-02",
+  "overall": 6,
+  "scores": {
+   "market_performance": 6,
+   "valuation_ratios": 5,
+   "profitability": 9,
+   "growth_metrics": 5,
+   "recommendations": 7,
+   "liquidity_and_solvency": 8,
+   "price_targets": 5,
+   "ownership_and_sentiment": 6,
+   "forecast_and_trends": 5
+  }
+ },
+ "META": {
+  "company": "Meta Platforms, Inc.",
+  "date": "2027-01-02",
+  "overall": 7,
+  "scores": {
+   "market_performance": 6,
+   "valuation_ratios": 6,
+   "profitability": 8,
+   "growth_metrics": 9,
+   "recommendations": 8,
+   "liquidity_and_solvency": 10,
+   "price_targets": 7,
+   "ownership_and_sentiment": 5,
+   "forecast_and_trends": 4
+  }
+ },
+ "MSFT": {
+  "company": "Microsoft Corporation",
+  "date": "2027-01-02",
+  "overall": 7,
+  "scores": {
+   "market_performance": 5,
+   "valuation_ratios": 8,
+   "profitability": 8,
+   "growth_metrics": 6,
+   "recommendations": 8,
+   "liquidity_and_solvency": 5,
+   "price_targets": 9,
+   "ownership_and_sentiment": 6,
+   "forecast_and_trends": 7
+  }
+ },
+ "MSTR": {
+  "company": "Strategy Inc",
+  "date": "2027-01-02",
+  "overall": 6,
+  "scores": {
+   "market_performance": 3,
+   "valuation_ratios": 7,
+   "profitability": 3,
+   "growth_metrics": 6,
+   "recommendations": 8,
+   "liquidity_and_solvency": 10,
+   "price_targets": 8,
+   "ownership_and_sentiment": 5,
+   "forecast_and_trends": 3
+  }
+ },
+ "MU": {
+  "company": "Micron Technology, Inc.",
+  "date": "2027-01-02",
+  "overall": 8,
+  "scores": {
+   "market_performance": 5,
+   "valuation_ratios": 10,
+   "profitability": 10,
+   "growth_metrics": 10,
+   "recommendations": 8,
+   "liquidity_and_solvency": 10,
+   "price_targets": 8,
+   "ownership_and_sentiment": 8,
+   "forecast_and_trends": 6
+  }
+ },
+ "NFLX": {
+  "company": "Netflix, Inc.",
+  "date": "2027-01-02",
+  "overall": 6,
+  "scores": {
+   "market_performance": 4,
+   "valuation_ratios": 6,
+   "profitability": 8,
+   "growth_metrics": 8,
+   "recommendations": 7,
+   "liquidity_and_solvency": 7,
+   "price_targets": 7,
+   "ownership_and_sentiment": 6,
+   "forecast_and_trends": 5
+  }
+ },
+ "NKE": {
+  "company": "NIKE, Inc.",
+  "date": "2027-01-02",
+  "overall": 5,
+  "scores": {
+   "market_performance": 4,
+   "valuation_ratios": 5,
+   "profitability": 6,
+   "growth_metrics": 2,
+   "recommendations": 5,
+   "liquidity_and_solvency": 9,
+   "price_targets": 5,
+   "ownership_and_sentiment": 5,
+   "forecast_and_trends": 4
+  }
+ },
+ "NVDA": {
+  "company": "NVIDIA Corporation",
+  "date": "2027-01-02",
+  "overall": 8,
+  "scores": {
+   "market_performance": 4,
+   "valuation_ratios": 8,
+   "profitability": 9,
+   "growth_metrics": 10,
+   "recommendations": 8,
+   "liquidity_and_solvency": 10,
+   "price_targets": 8,
+   "ownership_and_sentiment": 6,
+   "forecast_and_trends": 8
+  }
+ },
+ "NVO": {
+  "company": "Novo Nordisk A/S",
+  "date": "2027-01-02",
+  "overall": 6,
+  "scores": {
+   "market_performance": 4,
+   "valuation_ratios": 7,
+   "profitability": 9,
+   "growth_metrics": 3,
+   "recommendations": 5,
+   "liquidity_and_solvency": 3,
+   "price_targets": 5,
+   "ownership_and_sentiment": 4,
+   "forecast_and_trends": 8
+  }
+ },
+ "ORCL": {
+  "company": "Oracle Corporation",
+  "date": "2027-01-02",
+  "overall": 6,
+  "scores": {
+   "market_performance": 4,
+   "valuation_ratios": 9,
+   "profitability": 6,
+   "growth_metrics": 4,
+   "recommendations": 8,
+   "liquidity_and_solvency": 2,
+   "price_targets": 8,
+   "ownership_and_sentiment": 6,
+   "forecast_and_trends": 6
+  }
+ },
+ "PFE": {
+  "company": "Pfizer Inc.",
+  "date": "2027-01-02",
+  "overall": 6,
+  "scores": {
+   "market_performance": 5,
+   "valuation_ratios": 10,
+   "profitability": 7,
+   "growth_metrics": 3,
+   "recommendations": 6,
+   "liquidity_and_solvency": 6,
+   "price_targets": 6,
+   "ownership_and_sentiment": 5,
+   "forecast_and_trends": 6
+  }
+ },
+ "PLTR": {
+  "company": "Palantir Technologies Inc.",
+  "date": "2027-01-02",
+  "overall": 7,
+  "scores": {
+   "market_performance": 7,
+   "valuation_ratios": 3,
+   "profitability": 8,
+   "growth_metrics": 10,
+   "recommendations": 7,
+   "liquidity_and_solvency": 10,
+   "price_targets": 5,
+   "ownership_and_sentiment": 5,
+   "forecast_and_trends": 9
+  }
+ },
+ "PYPL": {
+  "company": "PayPal Holdings, Inc.",
+  "date": "2027-01-02",
+  "overall": 6,
+  "scores": {
+   "market_performance": 6,
+   "valuation_ratios": 8,
+   "profitability": 6,
+   "growth_metrics": 3,
+   "recommendations": 5,
+   "liquidity_and_solvency": 6,
+   "price_targets": 5,
+   "ownership_and_sentiment": 6,
+   "forecast_and_trends": 7
+  }
+ },
+ "QCOM": {
+  "company": "QUALCOMM Incorporated",
+  "date": "2027-01-02",
+  "overall": 5,
+  "scores": {
+   "market_performance": 4,
+   "valuation_ratios": 8,
+   "profitability": 6,
+   "growth_metrics": 2,
+   "recommendations": 6,
+   "liquidity_and_solvency": 7,
+   "price_targets": 6,
+   "ownership_and_sentiment": 6,
+   "forecast_and_trends": 4
+  }
+ },
+ "RKLB": {
+  "company": "Rocket Lab Corporation",
+  "date": "2027-01-02",
+  "overall": 6,
+  "scores": {
+   "market_performance": 3,
+   "valuation_ratios": 3,
+   "profitability": 2,
+   "growth_metrics": 10,
+   "recommendations": 8,
+   "liquidity_and_solvency": 10,
+   "price_targets": 8,
+   "ownership_and_sentiment": 4,
+   "forecast_and_trends": 5
+  }
+ },
+ "SBUX": {
+  "company": "Starbucks Corporation",
+  "date": "2027-01-02",
+  "overall": 6,
+  "scores": {
+   "market_performance": 6,
+   "valuation_ratios": 5,
+   "profitability": 6,
+   "growth_metrics": 7,
+   "recommendations": 6,
+   "liquidity_and_solvency": 2,
+   "price_targets": 5,
+   "ownership_and_sentiment": 5,
+   "forecast_and_trends": 6
+  }
+ },
+ "SHOP": {
+  "company": "Shopify Inc.",
+  "date": "2027-01-02",
+  "overall": 6,
+  "scores": {
+   "market_performance": 6,
+   "valuation_ratios": 4,
+   "profitability": 5,
+   "growth_metrics": 8,
+   "recommendations": 8,
+   "liquidity_and_solvency": 10,
+   "price_targets": 5,
+   "ownership_and_sentiment": 5,
+   "forecast_and_trends": 6
+  }
+ },
+ "SMCI": {
+  "company": "Super Micro Computer, Inc.",
+  "date": "2027-01-02",
+  "overall": 7,
+  "scores": {
+   "market_performance": 4,
+   "valuation_ratios": 9,
+   "profitability": 3,
+   "growth_metrics": 10,
+   "recommendations": 5,
+   "liquidity_and_solvency": 9,
+   "price_targets": 8,
+   "ownership_and_sentiment": 6,
+   "forecast_and_trends": 10
+  }
+ },
+ "SOFI": {
+  "company": "SoFi Technologies, Inc.",
+  "date": "2027-01-02",
+  "overall": 7,
+  "scores": {
+   "market_performance": 3,
+   "valuation_ratios": 7,
+   "profitability": 6,
+   "growth_metrics": 10,
+   "recommendations": 6,
+   "liquidity_and_solvency": 7,
+   "price_targets": 8,
+   "ownership_and_sentiment": 4,
+   "forecast_and_trends": 8
+  }
+ },
+ "TSLA": {
+  "company": "Tesla, Inc.",
+  "date": "2027-01-02",
+  "overall": 5,
+  "scores": {
+   "market_performance": 5,
+   "valuation_ratios": 4,
+   "profitability": 5,
+   "growth_metrics": 3,
+   "recommendations": 7,
+   "liquidity_and_solvency": 10,
+   "price_targets": 5,
+   "ownership_and_sentiment": 6,
+   "forecast_and_trends": 6
+  }
+ },
+ "TSM": {
+  "company": "Taiwan Semiconductor Manufacturing Company Limited",
+  "date": "2027-01-02",
+  "overall": 8,
+  "scores": {
+   "market_performance": 4,
+   "valuation_ratios": 8,
+   "profitability": 8,
+   "growth_metrics": 9,
+   "recommendations": 8,
+   "liquidity_and_solvency": 10,
+   "price_targets": 8,
+   "ownership_and_sentiment": 4,
+   "forecast_and_trends": 8
+  }
+ },
+ "UBER": {
+  "company": "Uber Technologies, Inc.",
+  "date": "2027-01-02",
+  "overall": 5,
+  "scores": {
+   "market_performance": 4,
+   "valuation_ratios": 10,
+   "profitability": 4,
+   "growth_metrics": 3,
+   "recommendations": 8,
+   "liquidity_and_solvency": 4,
+   "price_targets": 8,
+   "ownership_and_sentiment": 6,
+   "forecast_and_trends": 1
+  }
+ },
+ "UNH": {
+  "company": "UnitedHealth Group Incorporated",
+  "date": "2027-01-02",
+  "overall": 7,
+  "scores": {
+   "market_performance": 5,
+   "valuation_ratios": 9,
+   "profitability": 5,
+   "growth_metrics": 6,
+   "recommendations": 8,
+   "liquidity_and_solvency": 3,
+   "price_targets": 9,
+   "ownership_and_sentiment": 6,
+   "forecast_and_trends": 7
+  }
+ },
+ "V": {
+  "company": "Visa Inc.",
+  "date": "2027-01-02",
+  "overall": 7,
+  "scores": {
+   "market_performance": 7,
+   "valuation_ratios": 3,
+   "profitability": 10,
+   "growth_metrics": 8,
+   "recommendations": 8,
+   "liquidity_and_solvency": 9,
+   "price_targets": 5,
+   "ownership_and_sentiment": 6,
+   "forecast_and_trends": 6
+  }
+ },
+ "WMT": {
+  "company": "Walmart Inc.",
+  "date": "2027-01-02",
+  "overall": 5,
+  "scores": {
+   "market_performance": 6,
+   "valuation_ratios": 4,
+   "profitability": 5,
+   "growth_metrics": 3,
+   "recommendations": 8,
+   "liquidity_and_solvency": 2,
+   "price_targets": 6,
+   "ownership_and_sentiment": 5,
+   "forecast_and_trends": 6
+  }
+ },
+ "XOM": {
+  "company": "ExxonMobil Holdings Corporation",
+  "date": "2027-01-02",
+  "overall": 7,
+  "scores": {
+   "market_performance": 6,
+   "valuation_ratios": 6,
+   "profitability": 7,
+   "growth_metrics": 7,
+   "recommendations": 6,
+   "liquidity_and_solvency": 10,
+   "price_targets": 6,
+   "ownership_and_sentiment": 6,
+   "forecast_and_trends": 7
+  }
+ }
+}

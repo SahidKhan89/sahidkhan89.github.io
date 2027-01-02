@@ -1,0 +1,20 @@
+  <nav class="site-nav" aria-label="Main">
+    <div class="nav-inner">
+      <a class="brand" href="/"><img src="/images/logo.png" alt="" width="32" height="32" />Stock Score</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="/#features">Features</a>
+        <a href="/#screenshots">App Preview</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/stock/" aria-current="true">Stock Scores</a>
+        <a href="/news.html">Market News</a>
+        <a href="/privacy-policy.html">Privacy</a>
+        <a href="/contact.html">Contact</a>
+      </div>
+    </div>
+  </nav>
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', function () {
+      this.setAttribute('aria-expanded', document.getElementById('navLinks').classList.toggle('active'));
+    });
+  </script>

@@ -206,6 +206,11 @@
     .footer-bottom { max-width: 1200px; margin: 2rem auto 0; padding-top: 2rem; border-top: 1px solid var(--border); text-align: center; color: var(--text-dim); font-size: 0.8rem; }
 
     /* ── Mobile ── */
+    /* Keep the links on one line on tablets */
+    @media (min-width: 769px) and (max-width: 1000px) {
+      nav .logo { font-size: 1.1rem; white-space: nowrap; }
+      nav .nav-links { gap: 0.7rem; font-size: 0.8rem; white-space: nowrap; }
+    }
     @media (max-width: 768px) {
       .mobile-menu-btn { display: block; }
       nav .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; background: rgba(12,12,13,0.98); border-bottom: 1px solid var(--border); padding: 1.5rem; gap: 1rem; }
@@ -226,6 +231,10 @@
       </a>
       <div class="nav-links" id="navLinks">
         <a href="/">Home</a>
+        <a href="/#features">Features</a>
+        <a href="/#screenshots">App Preview</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/stock/">Stock Scores</a>
         <a href="news.html" class="active">Market News</a>
         <a href="privacy-policy.html">Privacy</a>
         <a href="contact.html">Contact</a>
@@ -283,6 +292,7 @@
         <h3>Quick Links</h3>
         <ul>
           <li><a href="/">Home</a></li>
+          <li><a href="/stock/">Stock Scores</a></li>
           <li><a href="news.html">Market News</a></li>
           <li><a href="contact.html">Contact Us</a></li>
         </ul>
@@ -301,7 +311,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2025 Stock Score. All rights reserved. Investment involves risk. Past performance does not guarantee future results.</p>
+      <p>© 2027 Stock Score. All rights reserved. Investment involves risk. Past performance does not guarantee future results.</p>
     </div>
   </footer>
 

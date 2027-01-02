@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>$title</title>
+  <meta name="description" content="$description" />
+  <link rel="canonical" href="$url" />
+  <link rel="icon" href="/images/logo.png" />
+  <link rel="apple-touch-icon" href="/images/180.png" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="apple-itunes-app" content="app-id=6504912938" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Stock Score" />
+  <meta property="og:url" content="$url" />
+  <meta property="og:title" content="$title" />
+  <meta property="og:description" content="$description" />
+  <meta property="og:image" content="https://www.stockscore.co.uk/images/og-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@StockScoreUK" />
+
+  <link rel="stylesheet" href="/stock/site.css" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Roboto, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      background: #0f172a linear-gradient(135deg, #0f172a, #1e293b) fixed;
+      color: #fff; line-height: 1.6; min-height: 100vh;
+    }
+    a { color: #2dd4bf; }
+    a:focus-visible { outline: 3px solid #2dd4bf; outline-offset: 3px; border-radius: 6px; }
+    main { width: 100%; max-width: 640px; margin: 0 auto; padding: 0 16px; }
+
+    .eyebrow { color: #00d2be; font-size: .875rem; font-weight: 600; letter-spacing: .08em; margin: 24px 0 8px; }
+    .company { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
+    .logo { width: 64px; height: 64px; border-radius: 8px; object-fit: contain; flex: none; }
+    .logo-text { display: grid; place-items: center; background: #424242; color: #2dd4bf; font-size: 1.5rem; font-weight: 700; }
+    h1 { font-size: 1.75rem; line-height: 1.2; }
+    h1 span { display: block; color: #adb5bd; font-size: 1rem; font-weight: 400; margin-top: 4px; }
+
+    .grid { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .tile { aspect-ratio: 1.5; border-radius: 10px; box-shadow: 2px 3px 6px rgba(0,0,0,.35); padding: 8px 6px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+      text-shadow: 0 1px 3px rgba(0,0,0,.65); }
+    .tile-name { font-size: .875rem; font-weight: 600; line-height: 1.15; }
+    .tile-score { font-size: 2.5rem; font-weight: 700; line-height: 1.15; }
+    .overall { width: 67%; min-width: 260px; margin: 20px auto 0; padding: 12px 32px; border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,.45); display: flex; justify-content: space-between; align-items: center;
+      text-shadow: 0 1px 3px rgba(0,0,0,.65); }
+    .overall strong { display: block; font-size: 1.375rem; line-height: 1.3; }
+    .overall small { font-size: .875rem; }
+    .overall-score { font-size: 3.75rem; font-weight: 700; line-height: 1; }
+    .updated { text-align: center; color: #adb5bd; font-size: .875rem; margin-top: 16px; }
+
+    .cta { text-align: center; margin: 32px 0; padding: 24px 16px; border-radius: 12px; background: rgba(20,184,166,.1); border: 1px solid rgba(20,184,166,.4); }
+    h2 { font-size: 1.25rem; line-height: 1.3; margin-bottom: 8px; }
+    .cta p { color: #cbd5e1; }
+    .stores { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 16px; }
+    .stores img { display: block; height: 48px; width: auto; }
+
+    .about p { color: #cbd5e1; margin-bottom: 24px; }
+    dl { display: grid; gap: 12px; }
+    dt { font-weight: 600; }
+    dd { color: #adb5bd; }
+
+    @media (max-width: 480px) {
+      .grid { gap: 8px; }
+      .tile { aspect-ratio: 1.2; padding: 6px 2px; }
+      .tile-name { font-size: clamp(.625rem, 3vw, .75rem); }
+      .tile-score { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+$nav
+  <main>
+    <section>
+      <p class="eyebrow">STOCK SCORE</p>
+      <div class="company">
+        $logo
+        <h1>$ticker <span>$company</span></h1>
+      </div>
+      <ul class="grid">
+$tiles
+      </ul>
+      <div class="overall" style="background:$overall_bg">
+        <div><strong>Overall Score</strong><small>(All scores out of 10)</small></div>
+        <span class="overall-score">$overall</span>
+      </div>
+      <p class="updated">Last updated <time datetime="$iso_date">$date</time></p>
+    </section>
+
+    <section class="cta">
+      <h2>Explore $name in the Stock Score App</h2>
+      <p>Charts, the numbers behind the scores and thousands more stocks. Free to download.</p>
+      <div class="stores">
+        <a href="https://apps.apple.com/app/id6504912938"><img src="/images/applestore.svg" alt="Download Stock Score on the App Store" /></a>
+        <a href="https://play.google.com/store/apps/details?id=com.skhan.stockscore"><img src="/images/googleplay.svg" alt="Get Stock Score on Google Play" /></a>
+      </div>
+    </section>
+
+    <section class="about">
+      <h2>$name Score Summary</h2>
+      <p>$summary</p>
+      <h2>What each category measures</h2>
+      <dl>
+$meanings
+      </dl>
+    </section>
+    <p class="disclaimer">This is data, not financial advice. Scores are calculated automatically from market data, can change, and may contain errors. Investments can fall as well as rise.</p>
+  </main>
+
+$footer</body>
+</html>
