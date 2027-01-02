@@ -149,8 +149,7 @@ def render_list(stocks):
     return template("stock_list_template.html").substitute(
         nav=template("stock_nav_template.html").template,
         footer=template("stock_footer_template.html").substitute(year=latest[:4]),
-        rows=rows, count=len(stocks), url=f"{SITE}/stock/",
-        iso_date=latest, date=long_date(latest))
+        rows=rows, count=len(stocks), url=f"{SITE}/stock/")
 
 
 def update_sitemap(stocks):
